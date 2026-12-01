@@ -1,5 +1,8 @@
 # 🧾 Change Log
 
+## [v2.6.13] - 2026-12-01
+🎉 Fix Native preview and some other minor bugs...
+
 ## [v2.6.12] - 2026-11-22
 🎉 Fix Translate task, Native render and some other minor bugs...
 
