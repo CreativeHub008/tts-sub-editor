@@ -1,5 +1,8 @@
 # 🧾 Change Log
 
+## [v2.6.15] - 2026-12-05
+🎉 Fix TTS free Too Many Requests, fix translate task, add intro/outro template and made several other minor changes.
+
 ## [v2.6.13] - 2026-12-01
 🎉 Fix Native preview and some other minor bugs...
 
