@@ -1,5 +1,8 @@
 # 🧾 Change Log
 
+## [v2.6.18] - 2026-12-17
+🎉 Update legacy translate task and some other minor bugs...
+
 ## [v2.6.17] - 2026-12-13
 🎉 Fix Translate task and some other minor bugs...
 
