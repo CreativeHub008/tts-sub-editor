@@ -1,7 +1,7 @@
 # 🧾 Change Log
 
 ## [v2.6.19] - 2026-12-26
-🚀🚀🚀 Upgrade to v3
+🚀🚀🚀 Upgrade to v3 **[⬇ Down SubCraft Studio v3 for Windows](https://github.com/CreativeHub008/SubCraft-Studio-Releases/releases/download/app_updater/SubCraft-Setup-online.exe)**
 
 ## [v2.6.18] - 2026-12-17
 🎉 Update legacy translate task and some other minor bugs...
